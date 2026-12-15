@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Date and time format specifiers</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; background: #f5f5f5; color: #222; margin: 0; padding: 2rem 1rem; }
+    main { max-width: 900px; margin: 0 auto; }
+    h1 { font-size: 1.8rem; }
+    .table-border { background: #39ff14; padding: 25px; overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; background: white; }
+    th, td { padding: 0.65rem 0.85rem; border: 1px solid #ccc; text-align: left; vertical-align: top; }
+    th { background: #222; color: white; }
+    tbody tr:nth-child(even) { background: #f1f1f1; }
+    td:first-child { font-family: monospace; font-weight: bold; white-space: nowrap; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Date and time format specifiers</h1>
+  <div class="table-border">
+    <table>
+      <thead><tr><th scope="col">Format</th><th scope="col">Description</th></tr></thead>
+      <tbody>
+        <tr><td>%a</td><td>Abbreviated weekday name (Sun to Sat)</td></tr>
+        <tr><td>%b</td><td>Abbreviated month name (Jan to Dec)</td></tr>
+        <tr><td>%c</td><td>Numeric month name (0 to 12)</td></tr>
+        <tr><td>%D</td><td>Day of the month as a numeric value, followed by suffix (1st, 2nd, 3rd, ...)</td></tr>
+        <tr><td>%d</td><td>Day of the month as a numeric value (01 to 31)</td></tr>
+        <tr><td>%e</td><td>Day of the month as a numeric value (0 to 31)</td></tr>
+        <tr><td>%f</td><td>Microseconds (000000 to 999999)</td></tr>
+        <tr><td>%H</td><td>Hour (00 to 23)</td></tr>
+        <tr><td>%h</td><td>Hour (00 to 12)</td></tr>
+        <tr><td>%I</td><td>Hour (00 to 12)</td></tr>
+        <tr><td>%i</td><td>Minutes (00 to 59)</td></tr>
+        <tr><td>%j</td><td>Day of the year (001 to 366)</td></tr>
+        <tr><td>%k</td><td>Hour (0 to 23)</td></tr>
+        <tr><td>%l</td><td>Hour (1 to 12)</td></tr>
+        <tr><td>%M</td><td>Month name in full (January to December)</td></tr>
+        <tr><td>%m</td><td>Month name as a numeric value (00 to 12)</td></tr>
+        <tr><td>%p</td><td>AM or PM</td></tr>
+        <tr><td>%r</td><td>Time in 12 hour AM or PM format (hh:mm:ss AM/PM)</td></tr>
+        <tr><td>%S</td><td>Seconds (00 to 59)</td></tr>
+        <tr><td>%s</td><td>Seconds (00 to 59)</td></tr>
+        <tr><td>%T</td><td>Time in 24 hour format (hh:mm:ss)</td></tr>
+        <tr><td>%U</td><td>Week where Sunday is the first day of the week (00 to 53)</td></tr>
+        <tr><td>%u</td><td>Week where Monday is the first day of the week (00 to 53)</td></tr>
+        <tr><td>%V</td><td>Week where Sunday is the first day of the week (01 to 53). Used with %X</td></tr>
+        <tr><td>%v</td><td>Week where Monday is the first day of the week (01 to 53). Used with %x</td></tr>
+        <tr><td>%W</td><td>Weekday name in full (Sunday to Saturday)</td></tr>
+        <tr><td>%w</td><td>Day of the week where Sunday=0 and Saturday=6</td></tr>
+        <tr><td>%X</td><td>Year for the week where Sunday is the first day of the week. Used with %V</td></tr>
+        <tr><td>%x</td><td>Year for the week where Monday is the first day of the week. Used with %v</td></tr>
+        <tr><td>%Y</td><td>Year as a numeric, 4-digit value</td></tr>
+        <tr><td>%y</td><td>Year as a numeric, 2-digit value</td></tr>
+      </tbody>
+    </table>
+  </div>
+</main>
+</body>
+</html>
